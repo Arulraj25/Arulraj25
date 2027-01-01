@@ -4,9 +4,6 @@
 
 <br/>
 
-<a href="https://arulraj25.github.io/">
-  <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-Visit%20Site-6366F1?style=for-the-badge" />
-</a>
 <a href="https://www.linkedin.com/in/arulraj25/">
   <img src="https://img.shields.io/badge/LinkedIn-Arulraj%20V-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
